@@ -6,7 +6,7 @@ const SENTIQ_CONFIG = {
   whatsappNumber: "94773074565",       // Digits only, international format
   hotlineNumber1: "94773074565",       // Primary hotline
   hotlineNumber2: "94713455788",       // Secondary hotline
-  emailAddress: "sentiqsolution@gmail.com"
+  emailAddress: "info@sentiq.lk"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
